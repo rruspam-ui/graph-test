@@ -1,0 +1,52 @@
+.time-series-chart-card {
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    border-radius: 12px;
+    padding: 16px;
+    background-color: #fff;
+}
+
+.custom-tooltip {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+    padding: 12px 14px;
+    min-width: 180px;
+    font-family: inherit;
+}
+
+.custom-tooltip-header {
+    font-size: 13px;
+    color: #6b7280;
+    margin-bottom: 8px;
+}
+
+.custom-tooltip-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 3px 0;
+    font-size: 14px;
+}
+
+.custom-tooltip-swatch {
+    width: 10px;
+    height: 10px;
+    flex-shrink: 0;
+}
+
+.custom-tooltip-swatch--square {
+    border-radius: 2px;
+}
+
+.custom-tooltip-swatch--circle {
+    border-radius: 50%;
+}
+
+.custom-tooltip-label {
+    color: #374151;
+}
+
+.custom-tooltip-value {
+    font-weight: 700;
+    margin-left: auto;
+}
